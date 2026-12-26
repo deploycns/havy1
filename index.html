@@ -11,40 +11,40 @@
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&amp;family=Playfair+Display:ital,wght@0,600;1,500&amp;display=swap" rel="stylesheet"/>
 <style>
     /* ════════════════════════════════════════════════════
-       ROOT / DESIGN TOKENS  —  Rose & Peach palette
+       ROOT / DESIGN TOKENS  —  Pastel Purple & Lavender palette
     ════════════════════════════════════════════════════ */
     :root {
-      /* Primary rose-coral shades */
-      --rose-50:  #fff5f5;
-      --rose-100: #ffe8e6;
-      --rose-200: #ffccc8;
-      --rose-300: #ffa49d;
-      --rose-400: #ff7168;
-      --rose-500: #f74f44;
-      --rose-600: #e03029;
-      --rose-700: #bc2420;
-      --rose-800: #9b211e;
-      --rose-900: #61100e;
+      /* Primary pastel purple / lavender shades */
+      --rose-50:  #faf7ff;
+      --rose-100: #f2ebff;
+      --rose-200: #e4d4ff;
+      --rose-300: #cfb3ff;
+      --rose-400: #b287f5;
+      --rose-500: #9561e2;
+      --rose-600: #7e49cc;
+      --rose-700: #6538a8;
+      --rose-800: #4d2980;
+      --rose-900: #2e1650;
 
-      /* Warm accent: peach & gold */
-      --peach:     #ff9a7b;
-      --peach-lt:  #ffd5c2;
-      --gold:      #d4a843;
-      --gold-lt:   #f0d48c;
+      /* Soft accents: periwinkle, blush lilac & soft gold */
+      --peach:     #c4a1ff;
+      --peach-lt:  #e9d8fd;
+      --gold:      #b79ced;
+      --gold-lt:   #dfd3f8;
 
-      /* Neutral warm */
-      --cream:      #fffaf7;
-      --cream-dark: #f5ede6;
+      /* Neutral soft lavender-white */
+      --cream:      #fcfaff;
+      --cream-dark: #f2ecf9;
 
       /* Text */
-      --text-dark:  #2a1210;
-      --text-mid:   #5c2820;
-      --text-soft:  #8c5a52;
-      --text-muted: #b89088;
+      --text-dark:  #26143d;
+      --text-mid:   #4b3268;
+      --text-soft:  #755c94;
+      --text-muted: #9e8ab8;
 
       /* Glass */
-      --glass-bg:     rgba(255,255,255,0.62);
-      --glass-border: rgba(255,164,157,0.30);
+      --glass-bg:     rgba(255,255,255,0.66);
+      --glass-border: rgba(186,155,235,0.32);
 
       /* Radii */
       --radius-sm: 10px;
@@ -53,9 +53,9 @@
       --radius-xl: 40px;
 
       /* Shadows */
-      --shadow-sm: 0 2px 10px rgba(188,36,32,.08);
-      --shadow-md: 0 8px 30px rgba(188,36,32,.14);
-      --shadow-lg: 0 20px 60px rgba(188,36,32,.20);
+      --shadow-sm: 0 2px 10px rgba(101,56,168,.08);
+      --shadow-md: 0 8px 30px rgba(101,56,168,.14);
+      --shadow-lg: 0 20px 60px rgba(101,56,168,.20);
     }
 
     /* ════════════════════════════════════════════════════
@@ -107,7 +107,7 @@
     #navbar {
       position: fixed; top: 0; left: 0; right: 0; z-index: 900;
       backdrop-filter: blur(18px) saturate(180%);
-      background: rgba(255,250,247,.86);
+      background: rgba(252,250,255,.86);
       border-bottom: 1px solid var(--glass-border);
       transition: box-shadow .3s;
     }
@@ -188,11 +188,11 @@
       background: linear-gradient(135deg, var(--rose-600), var(--rose-500));
       color: #fff; padding: 14px 30px; border-radius: 99px;
       font-size: .9rem; font-weight: 700; text-decoration: none;
-      box-shadow: 0 6px 24px rgba(188,36,32,.32);
+      box-shadow: 0 6px 24px rgba(101,56,168,.30);
       transition: transform .25s, box-shadow .25s;
       border: none; cursor: pointer;
     }
-    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 10px 36px rgba(188,36,32,.42); }
+    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 10px 36px rgba(101,56,168,.40); }
     .btn-secondary {
       display: inline-flex; align-items: center; gap: 8px;
       background: var(--glass-bg); border: 1.5px solid var(--rose-300);
@@ -361,13 +361,13 @@
       padding: 28px 28px 18px;
       position: relative; overflow: hidden;
     }
-    /* week colour bands — rose/peach/gold family */
-    .wk1 .week-card-header { background: linear-gradient(135deg,#bc2420,#f74f44); }
-    .wk2 .week-card-header { background: linear-gradient(135deg,#c93d20,#ff7148); }
-    .wk3 .week-card-header { background: linear-gradient(135deg,#c55e20,#ff9060); }
-    .wk4 .week-card-header { background: linear-gradient(135deg,#b07c24,#d4a843); }
-    .wk5 .week-card-header { background: linear-gradient(135deg,#a0593c,#e08060); }
-    .wk6 .week-card-header { background: linear-gradient(135deg,#8b2460,#d45090); }
+    /* week colour bands — pastel purple / lavender / periwinkle / orchid family */
+    .wk1 .week-card-header { background: linear-gradient(135deg,#6f42c1,#a678e8); }
+    .wk2 .week-card-header { background: linear-gradient(135deg,#7b52ab,#b892e6); }
+    .wk3 .week-card-header { background: linear-gradient(135deg,#5e60ce,#9d9ef5); }
+    .wk4 .week-card-header { background: linear-gradient(135deg,#8367c7,#c2a5f2); }
+    .wk5 .week-card-header { background: linear-gradient(135deg,#8b5a9e,#c88fd6); }
+    .wk6 .week-card-header { background: linear-gradient(135deg,#6b3fa0,#b07cd8); }
 
     .week-label {
       font-size: .75rem; font-weight: 700; letter-spacing: .15em;
@@ -463,7 +463,7 @@
        REFLECTION / CONCLUSION SECTION
     ════════════════════════════════════════════════════ */
     #reflection {
-      background: linear-gradient(135deg, #5c1210 0%, #8b2420 55%, #6b1a38 100%);
+      background: linear-gradient(135deg, #351b5c 0%, #5a3194 55%, #4a2578 100%);
       color: #fff;
     }
     #reflection .section-tag { background: rgba(255,255,255,.15); color: #fff; border-color: rgba(255,255,255,.3); }
@@ -597,9 +597,9 @@
 ═══════════════════════════════════════════════ -->
 <section aria-labelledby="hero-title" id="hero">
 <!-- decorative petals (SVG) -->
-<svg class="petal" fill="none" style="top:11%;left:4%;width:72px;height:72px;animation-delay:-2s" viewbox="0 0 72 72" xmlns="http://www.w3.org/2000/svg"><ellipse cx="36" cy="36" fill="#f74f44" rx="14" ry="32" transform="rotate(-30 36 36)"></ellipse></svg>
-<svg class="petal" fill="none" style="top:68%;right:6%;width:56px;height:56px;animation-delay:-5s" viewbox="0 0 56 56" xmlns="http://www.w3.org/2000/svg"><ellipse cx="28" cy="28" fill="#ff9a7b" rx="10" ry="24" transform="rotate(20 28 28)"></ellipse></svg>
-<svg class="petal" fill="none" style="bottom:9%;left:48%;width:48px;height:48px;animation-delay:-1s" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><ellipse cx="24" cy="24" fill="#d4a843" rx="8" ry="20" transform="rotate(10 24 24)"></ellipse></svg>
+<svg class="petal" fill="none" style="top:11%;left:4%;width:72px;height:72px;animation-delay:-2s" viewbox="0 0 72 72" xmlns="http://www.w3.org/2000/svg"><ellipse cx="36" cy="36" fill="#9561e2" rx="14" ry="32" transform="rotate(-30 36 36)"></ellipse></svg>
+<svg class="petal" fill="none" style="top:68%;right:6%;width:56px;height:56px;animation-delay:-5s" viewbox="0 0 56 56" xmlns="http://www.w3.org/2000/svg"><ellipse cx="28" cy="28" fill="#c4a1ff" rx="10" ry="24" transform="rotate(20 28 28)"></ellipse></svg>
+<svg class="petal" fill="none" style="bottom:9%;left:48%;width:48px;height:48px;animation-delay:-1s" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><ellipse cx="24" cy="24" fill="#b79ced" rx="8" ry="20" transform="rotate(10 24 24)"></ellipse></svg>
 <div class="hero-grid">
 <!-- Left content -->
 <div class="fade-up">
@@ -630,7 +630,7 @@
 <div class="hero-avatar" role="img" aria-label="Bông hoa đại diện">
 <svg viewBox="0 0 160 160" width="148" height="148" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
   <g transform="translate(80,80)">
-    <g fill="#fff5f5" stroke="#ffccc8" stroke-width="1.5">
+    <g fill="#faf7ff" stroke="#e4d4ff" stroke-width="1.5">
       <ellipse cx="0" cy="-38" rx="18" ry="30" transform="rotate(0)"/>
       <ellipse cx="0" cy="-38" rx="18" ry="30" transform="rotate(45)"/>
       <ellipse cx="0" cy="-38" rx="18" ry="30" transform="rotate(90)"/>
@@ -640,7 +640,7 @@
       <ellipse cx="0" cy="-38" rx="18" ry="30" transform="rotate(270)"/>
       <ellipse cx="0" cy="-38" rx="18" ry="30" transform="rotate(315)"/>
     </g>
-    <g fill="#ffd5c2" opacity="0.9">
+    <g fill="#e4d4ff" opacity="0.92">
       <ellipse cx="0" cy="-26" rx="12" ry="20" transform="rotate(22.5)"/>
       <ellipse cx="0" cy="-26" rx="12" ry="20" transform="rotate(67.5)"/>
       <ellipse cx="0" cy="-26" rx="12" ry="20" transform="rotate(112.5)"/>
@@ -650,8 +650,8 @@
       <ellipse cx="0" cy="-26" rx="12" ry="20" transform="rotate(292.5)"/>
       <ellipse cx="0" cy="-26" rx="12" ry="20" transform="rotate(337.5)"/>
     </g>
-    <circle r="18" fill="#d4a843"/>
-    <circle r="11" fill="#f0d48c"/>
+    <circle r="18" fill="#f3d27a"/>
+    <circle r="11" fill="#faebb8"/>
   </g>
 </svg>
 </div>
@@ -1196,8 +1196,8 @@
   const hero = document.getElementById('hero');
   function createSparkle() {
     const s = document.createElement('span');
-    /* rose-peach hue range: 0–30 */
-    const hue = Math.random() * 40;
+    /* pastel purple-lavender hue range: 255–310 */
+    const hue = 255 + Math.random() * 55;
     s.style.cssText = `
       position:absolute;
       width:5px; height:5px;
